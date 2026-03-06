@@ -117,10 +117,4 @@ docker logs -f superninja_container
 
 @AnouarBouy 🥷🏻
 
-@YassirCHAOUB 🥷🏻
-
-@Faza20-lab 🥷🏻
-
 @NadaBOUGHABA03 🥷🏻
-
-@danandoha 🥷🏻
